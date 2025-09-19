@@ -1,7 +1,9 @@
-# Vue 3 + Vite
+### 鸡缘巧合 (Serendipity Chicken)
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs,
-check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+## 欢迎来到“鸡缘巧合”的世界！(｡･ω･｡)ﾉ♡
 
-Learn more about IDE Support for Vue in
-the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+这是一个基于老乡鸡官方开源的《菜品溯源报告》而诞生的交互式菜谱浏览器。
+
+你是否也曾对着冰箱里的食材发愁，不知道能做出什么样的美味佳肴？这个小项目希望能为你带来一点点灵感，让你轻松发现，原来用手边的普通食材，也能烹饪出老乡鸡的经典味道。
+
+项目的核心理念是“因食结缘”，希望每一次的烹饪都成为一场美丽的“鸡缘巧合”。
