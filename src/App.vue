@@ -17,7 +17,7 @@
 
       <v-btn
           icon
-          href=""
+          href="https://github.com/KazeLiu/serendipity-chicken"
           target="_blank"
           title="查看项目源码"
       >
